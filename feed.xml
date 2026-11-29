@@ -6,7 +6,7 @@
   <atom:link href="https://scottmills.github.io/localllama-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily audio recap of the top posts and discussions on r/LocalLLaMA: new open-weight models, local inference tools, and hardware.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 28 Nov 2026 06:25:22 -0600</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 06:28:03 -0600</lastBuildDate>
   <itunes:author>Scott Mills</itunes:author>
   <itunes:owner><itunes:name>Scott Mills</itunes:name></itunes:owner>
   <itunes:image href="https://scottmills.github.io/localllama-daily/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Local Llama Daily — Nov 29, 2026: A LoRA that makes Inkling 2 Mini a 3D coder, the &quot;79% of AI GPUs are idle&quot; headline, a poisoned GGUF still on Ollama (update), CrowdGPT&#x27;s Crowd v1.5 (update), Betelgeuse&#x27;s expert-predicting oracle and new speed claims, the missing mid-size MoE, quick hits</title>
+    <description><![CDATA[<p>Daily recap of r/LocalLLaMA: A LoRA that makes Inkling 2 Mini a 3D coder, the &quot;79% of AI GPUs are idle&quot; headline, a poisoned GGUF still on Ollama (update), CrowdGPT&#x27;s Crowd v1.5 (update), Betelgeuse&#x27;s expert-predicting oracle and new speed claims, the missing mid-size MoE, quick hits.</p><ul><li>Related: Shifter Quantization (SQ) — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1y7o3d6/">https://www.reddit.com/r/LocalLLaMA/comments/1y7o3d6/</a></li></ul>]]></description>
+    <content:encoded><![CDATA[<p>Daily recap of r/LocalLLaMA: A LoRA that makes Inkling 2 Mini a 3D coder, the &quot;79% of AI GPUs are idle&quot; headline, a poisoned GGUF still on Ollama (update), CrowdGPT&#x27;s Crowd v1.5 (update), Betelgeuse&#x27;s expert-predicting oracle and new speed claims, the missing mid-size MoE, quick hits.</p><ul><li>Related: Shifter Quantization (SQ) — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1y7o3d6/">https://www.reddit.com/r/LocalLLaMA/comments/1y7o3d6/</a></li></ul>]]></content:encoded>
+    <enclosure url="https://scottmills.github.io/localllama-daily/episodes/2026-11-29.mp3" length="3040364" type="audio/mpeg"/>
+    <guid isPermaLink="false">localllama-daily-2026-11-29</guid>
+    <pubDate>Sun, 29 Nov 2026 07:00:00 -0600</pubDate>
+    <itunes:duration>00:06:20</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Local Llama Daily — Nov 28, 2026: Malware hidden in GGUF files on Hugging Face, a 24 KB bare-metal OS that claims 54% faster generation, why people use uncensored models, X users say a cloud model sabotaged their work, an AMD patch for llama.cpp, Inkling Unbound v3 and finetune fatigue (update), quick hits</title>
     <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Malware hidden in GGUF files on Hugging Face, a 24 KB bare-metal OS that claims 54% faster generation, why people use uncensored models, X users say a cloud model sabotaged their work, an AMD patch for llama.cpp, Inkling Unbound v3 and finetune fatigue (update), quick hits.</p><ul><li>Inkling-2-Mini-Unbound v3 and Inkling-2-Mini-Prime (update) — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1y6tjly/">https://www.reddit.com/r/LocalLLaMA/comments/1y6tjly/</a></li></ul>]]></description>
