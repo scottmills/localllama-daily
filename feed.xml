@@ -6,7 +6,7 @@
   <atom:link href="https://scottmills.github.io/localllama-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily audio recap of the top posts and discussions on r/LocalLLaMA: new open-weight models, local inference tools, and hardware.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 30 Nov 2026 06:32:46 -0600</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 06:35:41 -0600</lastBuildDate>
   <itunes:author>Scott Mills</itunes:author>
   <itunes:owner><itunes:name>Scott Mills</itunes:name></itunes:owner>
   <itunes:image href="https://scottmills.github.io/localllama-daily/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Local Llama Daily — Dec 1, 2026: Heretic&#x27;s developer reported dead and the project&#x27;s new maintainer, Qwen 4 4B, 27B and 35B-A3B spotted in engine PRs (update), an AI-written Rust rewrite of Nvidia&#x27;s Linux driver, an adversarial image that flips Qwen&#x27;s guardrails, the 128 GB regret thread, quick hits</title>
+    <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Heretic&#x27;s developer reported dead and the project&#x27;s new maintainer, Qwen 4 4B, 27B and 35B-A3B spotted in engine PRs (update), an AI-written Rust rewrite of Nvidia&#x27;s Linux driver, an adversarial image that flips Qwen&#x27;s guardrails, the 128 GB regret thread, quick hits.</p><ul><li>Quick hits: Gemini 4 wrote the initial weights as code — https://www.reddit.com/r/LocalLLaMA/comments/1y97wv9/ ; Anthropic&#x27;s cumulative definition includes post-training — https://www.reddit.com/r/LocalLLaMA/comments/1y9o4x6/ ; Granite Vision 5.0 4B — https://www.reddit.com/r/LocalLLaMA/comments/1y9a5lp/ ; Mistral-Multimodal-Embed-1B — https://www.reddit.com/r/LocalLLaMA/comments/1y9dfa1/ ; Baidu Unlimited-SVG — https://www.reddit.com/r/LocalLLaMA/comments/1y9sacx/ ; MiniCPM5-15B-A2.5B-Midtrain (update) — https://www.reddit.com/r/LocalLLaMA/comments/1y9z5x1/ ; olmicro from Ai2 — https://www.reddit.com/r/LocalLLaMA/comments/1y9d5i3/ ; EXL3 quants for Inkling2Mini — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1y9d7hm/">https://www.reddit.com/r/LocalLLaMA/comments/1y9d7hm/</a></li></ul>]]></description>
+    <content:encoded><![CDATA[<p>Daily recap of r/LocalLLaMA: Heretic&#x27;s developer reported dead and the project&#x27;s new maintainer, Qwen 4 4B, 27B and 35B-A3B spotted in engine PRs (update), an AI-written Rust rewrite of Nvidia&#x27;s Linux driver, an adversarial image that flips Qwen&#x27;s guardrails, the 128 GB regret thread, quick hits.</p><ul><li>Quick hits: Gemini 4 wrote the initial weights as code — https://www.reddit.com/r/LocalLLaMA/comments/1y97wv9/ ; Anthropic&#x27;s cumulative definition includes post-training — https://www.reddit.com/r/LocalLLaMA/comments/1y9o4x6/ ; Granite Vision 5.0 4B — https://www.reddit.com/r/LocalLLaMA/comments/1y9a5lp/ ; Mistral-Multimodal-Embed-1B — https://www.reddit.com/r/LocalLLaMA/comments/1y9dfa1/ ; Baidu Unlimited-SVG — https://www.reddit.com/r/LocalLLaMA/comments/1y9sacx/ ; MiniCPM5-15B-A2.5B-Midtrain (update) — https://www.reddit.com/r/LocalLLaMA/comments/1y9z5x1/ ; olmicro from Ai2 — https://www.reddit.com/r/LocalLLaMA/comments/1y9d5i3/ ; EXL3 quants for Inkling2Mini — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1y9d7hm/">https://www.reddit.com/r/LocalLLaMA/comments/1y9d7hm/</a></li></ul>]]></content:encoded>
+    <enclosure url="https://scottmills.github.io/localllama-daily/episodes/2026-12-01.mp3" length="2832236" type="audio/mpeg"/>
+    <guid isPermaLink="false">localllama-daily-2026-12-01</guid>
+    <pubDate>Tue, 01 Dec 2026 07:00:00 -0600</pubDate>
+    <itunes:duration>00:05:54</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Local Llama Daily — Nov 30, 2026: Looping layers bolted onto Qwen 3.8 27B, the long wait for Qwen 4, have open models plateaued? (update), the fight over tokens-per-second claims, 2-bit Inkling checkpoints, GPUs under $1000, quick hits</title>
     <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Looping layers bolted onto Qwen 3.8 27B, the long wait for Qwen 4, have open models plateaued? (update), the fight over tokens-per-second claims, 2-bit Inkling checkpoints, GPUs under $1000, quick hits.</p><ul></ul>]]></description>
