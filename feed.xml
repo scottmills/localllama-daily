@@ -6,7 +6,7 @@
   <atom:link href="https://scottmills.github.io/localllama-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily audio recap of the top posts and discussions on r/LocalLLaMA: new open-weight models, local inference tools, and hardware.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 03 Dec 2026 06:18:48 -0600</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 06:26:09 -0600</lastBuildDate>
   <itunes:author>Scott Mills</itunes:author>
   <itunes:owner><itunes:name>Scott Mills</itunes:name></itunes:owner>
   <itunes:image href="https://scottmills.github.io/localllama-daily/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Local Llama Daily — Dec 4, 2026: Qwen 4 35B-A3B is finally here (update), first-day tests and the benchmark fight, MiniCPM5 ships (update), Google&#x27;s MedGemma 2, Jensen Huang and the US open-weights debate, a language model for a 1998 Pentium, quick hits</title>
+    <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Qwen 4 35B-A3B is finally here (update), first-day tests and the benchmark fight, MiniCPM5 ships (update), Google&#x27;s MedGemma 2, Jensen Huang and the US open-weights debate, a language model for a 1998 Pentium, quick hits.</p><ul></ul>]]></description>
+    <content:encoded><![CDATA[<p>Daily recap of r/LocalLLaMA: Qwen 4 35B-A3B is finally here (update), first-day tests and the benchmark fight, MiniCPM5 ships (update), Google&#x27;s MedGemma 2, Jensen Huang and the US open-weights debate, a language model for a 1998 Pentium, quick hits.</p><ul></ul>]]></content:encoded>
+    <enclosure url="https://scottmills.github.io/localllama-daily/episodes/2026-12-04.mp3" length="2654444" type="audio/mpeg"/>
+    <guid isPermaLink="false">localllama-daily-2026-12-04</guid>
+    <pubDate>Fri, 04 Dec 2026 07:00:00 -0600</pubDate>
+    <itunes:duration>00:05:32</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Local Llama Daily — Dec 3, 2026: Moderna goes local while AWS offers &quot;on-prem&quot; Claude, a pure-assembly bare-metal engine on an RTX 3090, a 3T GLM 5.5 rumor (update), DeepSeek V4.1 Flash at home on DDR4, Swift Inkling 2 Mini, looped Qwen 3.8 Flash Next testing (update), quick hits</title>
     <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Moderna goes local while AWS offers &quot;on-prem&quot; Claude, a pure-assembly bare-metal engine on an RTX 3090, a 3T GLM 5.5 rumor (update), DeepSeek V4.1 Flash at home on DDR4, Swift Inkling 2 Mini, looped Qwen 3.8 Flash Next testing (update), quick hits.</p><ul></ul>]]></description>
