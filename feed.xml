@@ -6,7 +6,7 @@
   <atom:link href="https://scottmills.github.io/localllama-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily audio recap of the top posts and discussions on r/LocalLLaMA: new open-weight models, local inference tools, and hardware.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 04 Dec 2026 06:26:09 -0600</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 06:29:38 -0600</lastBuildDate>
   <itunes:author>Scott Mills</itunes:author>
   <itunes:owner><itunes:name>Scott Mills</itunes:name></itunes:owner>
   <itunes:image href="https://scottmills.github.io/localllama-daily/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Local Llama Daily — Dec 5, 2026: Qwen 4 35B&#x27;s reality check (update), why a 57B model is called 35B and why it&#x27;s hard to quantize, Fujitsu&#x27;s PHOTON 35B A3B, Black Forest Labs&#x27; FLUNG text diffusion model, YuE2 Tsunami Wave open music model, quick hits</title>
+    <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Qwen 4 35B&#x27;s reality check (update), why a 57B model is called 35B and why it&#x27;s hard to quantize, Fujitsu&#x27;s PHOTON 35B A3B, Black Forest Labs&#x27; FLUNG text diffusion model, YuE2 Tsunami Wave open music model, quick hits.</p><ul><li>Related: FLUNG (9B) brings FLUX to text — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yctjpc/">https://www.reddit.com/r/LocalLLaMA/comments/1yctjpc/</a></li></ul>]]></description>
+    <content:encoded><![CDATA[<p>Daily recap of r/LocalLLaMA: Qwen 4 35B&#x27;s reality check (update), why a 57B model is called 35B and why it&#x27;s hard to quantize, Fujitsu&#x27;s PHOTON 35B A3B, Black Forest Labs&#x27; FLUNG text diffusion model, YuE2 Tsunami Wave open music model, quick hits.</p><ul><li>Related: FLUNG (9B) brings FLUX to text — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yctjpc/">https://www.reddit.com/r/LocalLLaMA/comments/1yctjpc/</a></li></ul>]]></content:encoded>
+    <enclosure url="https://scottmills.github.io/localllama-daily/episodes/2026-12-05.mp3" length="2686316" type="audio/mpeg"/>
+    <guid isPermaLink="false">localllama-daily-2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 07:00:00 -0600</pubDate>
+    <itunes:duration>00:05:36</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Local Llama Daily — Dec 4, 2026: Qwen 4 35B-A3B is finally here (update), first-day tests and the benchmark fight, MiniCPM5 ships (update), Google&#x27;s MedGemma 2, Jensen Huang and the US open-weights debate, a language model for a 1998 Pentium, quick hits</title>
     <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Qwen 4 35B-A3B is finally here (update), first-day tests and the benchmark fight, MiniCPM5 ships (update), Google&#x27;s MedGemma 2, Jensen Huang and the US open-weights debate, a language model for a 1998 Pentium, quick hits.</p><ul></ul>]]></description>
