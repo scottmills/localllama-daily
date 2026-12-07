@@ -6,7 +6,7 @@
   <atom:link href="https://scottmills.github.io/localllama-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily audio recap of the top posts and discussions on r/LocalLLaMA: new open-weight models, local inference tools, and hardware.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 06 Dec 2026 06:23:54 -0600</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 06:23:31 -0600</lastBuildDate>
   <itunes:author>Scott Mills</itunes:author>
   <itunes:owner><itunes:name>Scott Mills</itunes:name></itunes:owner>
   <itunes:image href="https://scottmills.github.io/localllama-daily/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Local Llama Daily — Dec 7, 2026: Which Qwen 4 35B version to run (BF16 vs FP8 vs Strata vs GGUF), a director of AI says no to local, the community verdict and the Flash Next switch question, Qwen 4&#x27;s trouble outside English, why it stays fast at long context, Gryphe&#x27;s StyleTune, the Qwen Theft Auto city (update), quick hits</title>
+    <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Which Qwen 4 35B version to run (BF16 vs FP8 vs Strata vs GGUF), a director of AI says no to local, the community verdict and the Flash Next switch question, Qwen 4&#x27;s trouble outside English, why it stays fast at long context, Gryphe&#x27;s StyleTune, the Qwen Theft Auto city (update), quick hits.</p><ul><li>Related: A LoRA that fixes Qwen4-35B-A3B&#x27;s multilingual output — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ye7f7j/a_lora_that_fixes_qwen435ba3bs_multilingual/">https://www.reddit.com/r/LocalLLaMA/comments/1ye7f7j/a_lora_that_fixes_qwen435ba3bs_multilingual/</a></li></ul>]]></description>
+    <content:encoded><![CDATA[<p>Daily recap of r/LocalLLaMA: Which Qwen 4 35B version to run (BF16 vs FP8 vs Strata vs GGUF), a director of AI says no to local, the community verdict and the Flash Next switch question, Qwen 4&#x27;s trouble outside English, why it stays fast at long context, Gryphe&#x27;s StyleTune, the Qwen Theft Auto city (update), quick hits.</p><ul><li>Related: A LoRA that fixes Qwen4-35B-A3B&#x27;s multilingual output — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ye7f7j/a_lora_that_fixes_qwen435ba3bs_multilingual/">https://www.reddit.com/r/LocalLLaMA/comments/1ye7f7j/a_lora_that_fixes_qwen435ba3bs_multilingual/</a></li></ul>]]></content:encoded>
+    <enclosure url="https://scottmills.github.io/localllama-daily/episodes/2026-12-07.mp3" length="2958188" type="audio/mpeg"/>
+    <guid isPermaLink="false">localllama-daily-2026-12-07</guid>
+    <pubDate>Mon, 07 Dec 2026 07:00:00 -0600</pubDate>
+    <itunes:duration>00:06:10</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Local Llama Daily — Dec 6, 2026: Is AI about to be commoditized? (Qwen 4 week two, update), looping comes to Qwen 4 (update), ISTA&#x27;s carefully measured Qwen 4 quants, Heretic&#x27;s Oathburn fork and an Unbound teaser (update), a harness leaderboard nobody trusts, quick hits</title>
     <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Is AI about to be commoditized? (Qwen 4 week two, update), looping comes to Qwen 4 (update), ISTA&#x27;s carefully measured Qwen 4 quants, Heretic&#x27;s Oathburn fork and an Unbound teaser (update), a harness leaderboard nobody trusts, quick hits.</p><ul><li>Related: Don&#x27;t use Strata quants for Qwen4 — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ydib83/dont_use_strata_quants_for_qwen4_or_at_least_the/">https://www.reddit.com/r/LocalLLaMA/comments/1ydib83/dont_use_strata_quants_for_qwen4_or_at_least_the/</a></li></ul>]]></description>
