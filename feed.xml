@@ -6,7 +6,7 @@
   <atom:link href="https://scottmills.github.io/localllama-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily audio recap of the top posts and discussions on r/LocalLLaMA: new open-weight models, local inference tools, and hardware.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 07 Dec 2026 06:23:31 -0600</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 06:18:18 -0600</lastBuildDate>
   <itunes:author>Scott Mills</itunes:author>
   <itunes:owner><itunes:name>Scott Mills</itunes:name></itunes:owner>
   <itunes:image href="https://scottmills.github.io/localllama-daily/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Local Llama Daily — Dec 8, 2026: MiniMax&#x27;s SSD memory claim vs. what it really does, Qwen 4 Unbound is out (update), Qwen&#x27;s faster MTP update, was Qwen 4 trained for a 4-bit KV cache?, outgrowing LM Studio on an 8 GB card, the US &quot;addicted to Chinese AI&quot; report, quick hits</title>
+    <description><![CDATA[<p>Daily recap of r/LocalLLaMA: MiniMax&#x27;s SSD memory claim vs. what it really does, Qwen 4 Unbound is out (update), Qwen&#x27;s faster MTP update, was Qwen 4 trained for a 4-bit KV cache?, outgrowing LM Studio on an 8 GB card, the US &quot;addicted to Chinese AI&quot; report, quick hits.</p><ul></ul>]]></description>
+    <content:encoded><![CDATA[<p>Daily recap of r/LocalLLaMA: MiniMax&#x27;s SSD memory claim vs. what it really does, Qwen 4 Unbound is out (update), Qwen&#x27;s faster MTP update, was Qwen 4 trained for a 4-bit KV cache?, outgrowing LM Studio on an 8 GB card, the US &quot;addicted to Chinese AI&quot; report, quick hits.</p><ul></ul>]]></content:encoded>
+    <enclosure url="https://scottmills.github.io/localllama-daily/episodes/2026-12-08.mp3" length="2708972" type="audio/mpeg"/>
+    <guid isPermaLink="false">localllama-daily-2026-12-08</guid>
+    <pubDate>Tue, 08 Dec 2026 07:00:00 -0600</pubDate>
+    <itunes:duration>00:05:39</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Local Llama Daily — Dec 7, 2026: Which Qwen 4 35B version to run (BF16 vs FP8 vs Strata vs GGUF), a director of AI says no to local, the community verdict and the Flash Next switch question, Qwen 4&#x27;s trouble outside English, why it stays fast at long context, Gryphe&#x27;s StyleTune, the Qwen Theft Auto city (update), quick hits</title>
     <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Which Qwen 4 35B version to run (BF16 vs FP8 vs Strata vs GGUF), a director of AI says no to local, the community verdict and the Flash Next switch question, Qwen 4&#x27;s trouble outside English, why it stays fast at long context, Gryphe&#x27;s StyleTune, the Qwen Theft Auto city (update), quick hits.</p><ul><li>Related: A LoRA that fixes Qwen4-35B-A3B&#x27;s multilingual output — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ye7f7j/a_lora_that_fixes_qwen435ba3bs_multilingual/">https://www.reddit.com/r/LocalLLaMA/comments/1ye7f7j/a_lora_that_fixes_qwen435ba3bs_multilingual/</a></li></ul>]]></description>
