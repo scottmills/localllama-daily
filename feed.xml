@@ -6,7 +6,7 @@
   <atom:link href="https://scottmills.github.io/localllama-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily audio recap of the top posts and discussions on r/LocalLLaMA: new open-weight models, local inference tools, and hardware.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 08 Dec 2026 06:18:18 -0600</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 06:21:10 -0600</lastBuildDate>
   <itunes:author>Scott Mills</itunes:author>
   <itunes:owner><itunes:name>Scott Mills</itunes:name></itunes:owner>
   <itunes:image href="https://scottmills.github.io/localllama-daily/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Local Llama Daily — Dec 9, 2026: Expert streaming lands in llama.cpp while one user leaves it for Strata and Basalt, a million tokens of context on a 35B model, the tokens-per-second backlash goes satirical (update), the BBC bomb story and Microsoft&#x27;s call for AI safety laws, Theta predicts neural network weights, quick hits</title>
+    <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Expert streaming lands in llama.cpp while one user leaves it for Strata and Basalt, a million tokens of context on a 35B model, the tokens-per-second backlash goes satirical (update), the BBC bomb story and Microsoft&#x27;s call for AI safety laws, Theta predicts neural network weights, quick hits.</p><ul></ul>]]></description>
+    <content:encoded><![CDATA[<p>Daily recap of r/LocalLLaMA: Expert streaming lands in llama.cpp while one user leaves it for Strata and Basalt, a million tokens of context on a 35B model, the tokens-per-second backlash goes satirical (update), the BBC bomb story and Microsoft&#x27;s call for AI safety laws, Theta predicts neural network weights, quick hits.</p><ul></ul>]]></content:encoded>
+    <enclosure url="https://scottmills.github.io/localllama-daily/episodes/2026-12-09.mp3" length="2818028" type="audio/mpeg"/>
+    <guid isPermaLink="false">localllama-daily-2026-12-09</guid>
+    <pubDate>Wed, 09 Dec 2026 07:00:00 -0600</pubDate>
+    <itunes:duration>00:05:52</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Local Llama Daily — Dec 8, 2026: MiniMax&#x27;s SSD memory claim vs. what it really does, Qwen 4 Unbound is out (update), Qwen&#x27;s faster MTP update, was Qwen 4 trained for a 4-bit KV cache?, outgrowing LM Studio on an 8 GB card, the US &quot;addicted to Chinese AI&quot; report, quick hits</title>
     <description><![CDATA[<p>Daily recap of r/LocalLLaMA: MiniMax&#x27;s SSD memory claim vs. what it really does, Qwen 4 Unbound is out (update), Qwen&#x27;s faster MTP update, was Qwen 4 trained for a 4-bit KV cache?, outgrowing LM Studio on an 8 GB card, the US &quot;addicted to Chinese AI&quot; report, quick hits.</p><ul></ul>]]></description>
