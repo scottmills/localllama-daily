@@ -6,7 +6,7 @@
   <atom:link href="https://scottmills.github.io/localllama-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily audio recap of the top posts and discussions on r/LocalLLaMA: new open-weight models, local inference tools, and hardware.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:21:10 -0600</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 06:30:23 -0600</lastBuildDate>
   <itunes:author>Scott Mills</itunes:author>
   <itunes:owner><itunes:name>Scott Mills</itunes:name></itunes:owner>
   <itunes:image href="https://scottmills.github.io/localllama-daily/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Local Llama Daily — Dec 10, 2026: Nvidia&#x27;s Hugging Face warning and the TRACE Act ID-check bill, a &quot;qwen4-air&quot; spotted in Qwen&#x27;s code, GizInfer&#x27;s huge speed claims and its closed-source catch, Qwen 4 Unbound v1.2 (update), Qwen 4 on a 2017 GTX 1080 Ti, NAND prices finally dip, quick hits</title>
+    <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Nvidia&#x27;s Hugging Face warning and the TRACE Act ID-check bill, a &quot;qwen4-air&quot; spotted in Qwen&#x27;s code, GizInfer&#x27;s huge speed claims and its closed-source catch, Qwen 4 Unbound v1.2 (update), Qwen 4 on a 2017 GTX 1080 Ti, NAND prices finally dip, quick hits.</p><ul><li>Related: Concerned about the anti-local AI bill? Contact your congressman! — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yhasq6/concerned_about_the_antilocal_ai_bill_contact/">https://www.reddit.com/r/LocalLLaMA/comments/1yhasq6/concerned_about_the_antilocal_ai_bill_contact/</a></li></ul>]]></description>
+    <content:encoded><![CDATA[<p>Daily recap of r/LocalLLaMA: Nvidia&#x27;s Hugging Face warning and the TRACE Act ID-check bill, a &quot;qwen4-air&quot; spotted in Qwen&#x27;s code, GizInfer&#x27;s huge speed claims and its closed-source catch, Qwen 4 Unbound v1.2 (update), Qwen 4 on a 2017 GTX 1080 Ti, NAND prices finally dip, quick hits.</p><ul><li>Related: Concerned about the anti-local AI bill? Contact your congressman! — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yhasq6/concerned_about_the_antilocal_ai_bill_contact/">https://www.reddit.com/r/LocalLLaMA/comments/1yhasq6/concerned_about_the_antilocal_ai_bill_contact/</a></li></ul>]]></content:encoded>
+    <enclosure url="https://scottmills.github.io/localllama-daily/episodes/2026-12-10.mp3" length="2963180" type="audio/mpeg"/>
+    <guid isPermaLink="false">localllama-daily-2026-12-10</guid>
+    <pubDate>Thu, 10 Dec 2026 07:00:00 -0600</pubDate>
+    <itunes:duration>00:06:10</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Local Llama Daily — Dec 9, 2026: Expert streaming lands in llama.cpp while one user leaves it for Strata and Basalt, a million tokens of context on a 35B model, the tokens-per-second backlash goes satirical (update), the BBC bomb story and Microsoft&#x27;s call for AI safety laws, Theta predicts neural network weights, quick hits</title>
     <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Expert streaming lands in llama.cpp while one user leaves it for Strata and Basalt, a million tokens of context on a 35B model, the tokens-per-second backlash goes satirical (update), the BBC bomb story and Microsoft&#x27;s call for AI safety laws, Theta predicts neural network weights, quick hits.</p><ul></ul>]]></description>
