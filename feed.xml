@@ -6,7 +6,7 @@
   <atom:link href="https://scottmills.github.io/localllama-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily audio recap of the top posts and discussions on r/LocalLLaMA: new open-weight models, local inference tools, and hardware.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 10 Dec 2026 06:30:23 -0600</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 06:22:20 -0600</lastBuildDate>
   <itunes:author>Scott Mills</itunes:author>
   <itunes:owner><itunes:name>Scott Mills</itunes:name></itunes:owner>
   <itunes:image href="https://scottmills.github.io/localllama-daily/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Local Llama Daily — Dec 11, 2026: Ai2&#x27;s 72.6B Olmo MoE (not a Gemma), the open-weights crackdown fight turns to backups and torrents (update), two more Qwen models in training plus the Q4 debate (update), Hugging Face&#x27;s botted likes reproduced (update), Zyphra&#x27;s ZAYA diffusion coder, ads land in the Pi harness</title>
+    <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Ai2&#x27;s 72.6B Olmo MoE (not a Gemma), the open-weights crackdown fight turns to backups and torrents (update), two more Qwen models in training plus the Q4 debate (update), Hugging Face&#x27;s botted likes reproduced (update), Zyphra&#x27;s ZAYA diffusion coder, ads land in the Pi harness.</p><ul></ul>]]></description>
+    <content:encoded><![CDATA[<p>Daily recap of r/LocalLLaMA: Ai2&#x27;s 72.6B Olmo MoE (not a Gemma), the open-weights crackdown fight turns to backups and torrents (update), two more Qwen models in training plus the Q4 debate (update), Hugging Face&#x27;s botted likes reproduced (update), Zyphra&#x27;s ZAYA diffusion coder, ads land in the Pi harness.</p><ul></ul>]]></content:encoded>
+    <enclosure url="https://scottmills.github.io/localllama-daily/episodes/2026-12-11.mp3" length="2889260" type="audio/mpeg"/>
+    <guid isPermaLink="false">localllama-daily-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 07:00:00 -0600</pubDate>
+    <itunes:duration>00:06:01</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Local Llama Daily — Dec 10, 2026: Nvidia&#x27;s Hugging Face warning and the TRACE Act ID-check bill, a &quot;qwen4-air&quot; spotted in Qwen&#x27;s code, GizInfer&#x27;s huge speed claims and its closed-source catch, Qwen 4 Unbound v1.2 (update), Qwen 4 on a 2017 GTX 1080 Ti, NAND prices finally dip, quick hits</title>
     <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Nvidia&#x27;s Hugging Face warning and the TRACE Act ID-check bill, a &quot;qwen4-air&quot; spotted in Qwen&#x27;s code, GizInfer&#x27;s huge speed claims and its closed-source catch, Qwen 4 Unbound v1.2 (update), Qwen 4 on a 2017 GTX 1080 Ti, NAND prices finally dip, quick hits.</p><ul><li>Related: Concerned about the anti-local AI bill? Contact your congressman! — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yhasq6/concerned_about_the_antilocal_ai_bill_contact/">https://www.reddit.com/r/LocalLLaMA/comments/1yhasq6/concerned_about_the_antilocal_ai_bill_contact/</a></li></ul>]]></description>
