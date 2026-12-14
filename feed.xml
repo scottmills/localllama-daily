@@ -6,7 +6,7 @@
   <atom:link href="https://scottmills.github.io/localllama-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily audio recap of the top posts and discussions on r/LocalLLaMA: new open-weight models, local inference tools, and hardware.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 13 Dec 2026 06:40:34 -0600</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 06:24:10 -0600</lastBuildDate>
   <itunes:author>Scott Mills</itunes:author>
   <itunes:owner><itunes:name>Scott Mills</itunes:name></itunes:owner>
   <itunes:image href="https://scottmills.github.io/localllama-daily/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Local Llama Daily — Dec 14, 2026: Qwen 4 35B on a 2020 OnePlus phone, Autochart&#x27;s AI-made Rock Band charts, a smarter MoE expert cache, Qwen 4&#x27;s variant zoo plus Unbound v1.4 (update), the model-of-the-year results (update), quick hits</title>
+    <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Qwen 4 35B on a 2020 OnePlus phone, Autochart&#x27;s AI-made Rock Band charts, a smarter MoE expert cache, Qwen 4&#x27;s variant zoo plus Unbound v1.4 (update), the model-of-the-year results (update), quick hits.</p><ul><li>Qwen 4 35B vs Qwen 3.8 27B vs Inkling 2 Mini — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yk0y26/qwen_4_35b_vs_qwen_38_27b_vs_inkling_2_mini/">https://www.reddit.com/r/LocalLLaMA/comments/1yk0y26/qwen_4_35b_vs_qwen_38_27b_vs_inkling_2_mini/</a></li><li>Spellbreaker: Surgical Uncensoring for Reasoning Models — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yk9o2t/spellbreaker_surgical_uncensoring_for_reasoning/">https://www.reddit.com/r/LocalLLaMA/comments/1yk9o2t/spellbreaker_surgical_uncensoring_for_reasoning/</a></li><li>New llama-swap dashboard — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yk9r6c/new_llamaswap_dashboard_is_great/">https://www.reddit.com/r/LocalLLaMA/comments/1yk9r6c/new_llamaswap_dashboard_is_great/</a></li><li>Qwen2.5-3B trained on 1.4M YouTube comments with likes as the DPO signal — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yk4in9/i_trained_qwen253b_on_14m_youtube_comments_with/">https://www.reddit.com/r/LocalLLaMA/comments/1yk4in9/i_trained_qwen253b_on_14m_youtube_comments_with/</a></li></ul>]]></description>
+    <content:encoded><![CDATA[<p>Daily recap of r/LocalLLaMA: Qwen 4 35B on a 2020 OnePlus phone, Autochart&#x27;s AI-made Rock Band charts, a smarter MoE expert cache, Qwen 4&#x27;s variant zoo plus Unbound v1.4 (update), the model-of-the-year results (update), quick hits.</p><ul><li>Qwen 4 35B vs Qwen 3.8 27B vs Inkling 2 Mini — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yk0y26/qwen_4_35b_vs_qwen_38_27b_vs_inkling_2_mini/">https://www.reddit.com/r/LocalLLaMA/comments/1yk0y26/qwen_4_35b_vs_qwen_38_27b_vs_inkling_2_mini/</a></li><li>Spellbreaker: Surgical Uncensoring for Reasoning Models — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yk9o2t/spellbreaker_surgical_uncensoring_for_reasoning/">https://www.reddit.com/r/LocalLLaMA/comments/1yk9o2t/spellbreaker_surgical_uncensoring_for_reasoning/</a></li><li>New llama-swap dashboard — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yk9r6c/new_llamaswap_dashboard_is_great/">https://www.reddit.com/r/LocalLLaMA/comments/1yk9r6c/new_llamaswap_dashboard_is_great/</a></li><li>Qwen2.5-3B trained on 1.4M YouTube comments with likes as the DPO signal — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yk4in9/i_trained_qwen253b_on_14m_youtube_comments_with/">https://www.reddit.com/r/LocalLLaMA/comments/1yk4in9/i_trained_qwen253b_on_14m_youtube_comments_with/</a></li></ul>]]></content:encoded>
+    <enclosure url="https://scottmills.github.io/localllama-daily/episodes/2026-12-14.mp3" length="2829548" type="audio/mpeg"/>
+    <guid isPermaLink="false">localllama-daily-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 07:00:00 -0600</pubDate>
+    <itunes:duration>00:05:54</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Local Llama Daily — Dec 13, 2026: Run Qwen 4&#x27;s engram table at higher precision, an Ollama billboard reignites the cloud-funnel gripe, a $79 open-hardware NVLink bridge, Overtone&#x27;s realtime music restoration, the sub&#x27;s 2026 model of the year vote, Pi&#x27;s 20x commit spike (update), quick hits</title>
     <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Run Qwen 4&#x27;s engram table at higher precision, an Ollama billboard reignites the cloud-funnel gripe, a $79 open-hardware NVLink bridge, Overtone&#x27;s realtime music restoration, the sub&#x27;s 2026 model of the year vote, Pi&#x27;s 20x commit spike (update), quick hits.</p><ul></ul>]]></description>
