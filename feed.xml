@@ -6,7 +6,7 @@
   <atom:link href="https://scottmills.github.io/localllama-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily audio recap of the top posts and discussions on r/LocalLLaMA: new open-weight models, local inference tools, and hardware.</description>
   <language>en-us</language>
-  <lastBuildDate>Wed, 16 Dec 2026 06:21:07 -0600</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 06:18:57 -0600</lastBuildDate>
   <itunes:author>Scott Mills</itunes:author>
   <itunes:owner><itunes:name>Scott Mills</itunes:name></itunes:owner>
   <itunes:image href="https://scottmills.github.io/localllama-daily/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Local Llama Daily — Dec 17, 2026: DeepSeek V4 Pro served across 7 countries over the internet, Strata vs llama.cpp on the same GGUF (update), llama.cpp v1.2.0, the Qwen 4 35B shadow over 27B and Inkling 2 Mini, repasting RTX 3090s</title>
+    <description><![CDATA[<p>Daily recap of r/LocalLLaMA: DeepSeek V4 Pro served across 7 countries over the internet, Strata vs llama.cpp on the same GGUF (update), llama.cpp v1.2.0, the Qwen 4 35B shadow over 27B and Inkling 2 Mini, repasting RTX 3090s.</p><ul><li>Related: Strata devs in action — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ymp1p3/">https://www.reddit.com/r/LocalLLaMA/comments/1ymp1p3/</a></li></ul>]]></description>
+    <content:encoded><![CDATA[<p>Daily recap of r/LocalLLaMA: DeepSeek V4 Pro served across 7 countries over the internet, Strata vs llama.cpp on the same GGUF (update), llama.cpp v1.2.0, the Qwen 4 35B shadow over 27B and Inkling 2 Mini, repasting RTX 3090s.</p><ul><li>Related: Strata devs in action — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ymp1p3/">https://www.reddit.com/r/LocalLLaMA/comments/1ymp1p3/</a></li></ul>]]></content:encoded>
+    <enclosure url="https://scottmills.github.io/localllama-daily/episodes/2026-12-17.mp3" length="2738348" type="audio/mpeg"/>
+    <guid isPermaLink="false">localllama-daily-2026-12-17</guid>
+    <pubDate>Thu, 17 Dec 2026 07:00:00 -0600</pubDate>
+    <itunes:duration>00:05:42</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Local Llama Daily — Dec 16, 2026: DeepSeek V4.1 Flash 1214 climbs Artificial Analysis as the sub doubts AA (update), the &quot;DeepSeek on a 16 GB card&quot; clickbait rant, server DDR5 spot prices down 40%, engram tables that transfer between models, NVIDIA&#x27;s NVFP4 Qwen 4 quant, a fake MSRP 5090 on Amazon, quick hits</title>
     <description><![CDATA[<p>Daily recap of r/LocalLLaMA: DeepSeek V4.1 Flash 1214 climbs Artificial Analysis as the sub doubts AA (update), the &quot;DeepSeek on a 16 GB card&quot; clickbait rant, server DDR5 spot prices down 40%, engram tables that transfer between models, NVIDIA&#x27;s NVFP4 Qwen 4 quant, a fake MSRP 5090 on Amazon, quick hits.</p><ul><li>Qwen 4 27B is real, Intel was running it in October based on their activity in kernels fork — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ylr5u1/qwen_4_27b_is_real_intel_was_running_it_in/">https://www.reddit.com/r/LocalLLaMA/comments/1ylr5u1/qwen_4_27b_is_real_intel_was_running_it_in/</a></li><li>VRAMShare lets NVIDIA GeForce and AMD Radeon GPUs share VRAM directly — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ylhqx8/vramshare_lets_nvidia_geforce_and_amd_radeon_gpus/">https://www.reddit.com/r/LocalLLaMA/comments/1ylhqx8/vramshare_lets_nvidia_geforce_and_amd_radeon_gpus/</a></li><li>A new kind of cyberattack is targeting coding agents — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ylybvy/a_new_kind_of_cyberattack_is_targeting_coding/">https://www.reddit.com/r/LocalLLaMA/comments/1ylybvy/a_new_kind_of_cyberattack_is_targeting_coding/</a></li></ul>]]></description>
