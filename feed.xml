@@ -6,7 +6,7 @@
   <atom:link href="https://scottmills.github.io/localllama-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily audio recap of the top posts and discussions on r/LocalLLaMA: new open-weight models, local inference tools, and hardware.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 17 Dec 2026 06:18:57 -0600</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 06:25:42 -0600</lastBuildDate>
   <itunes:author>Scott Mills</itunes:author>
   <itunes:owner><itunes:name>Scott Mills</itunes:name></itunes:owner>
   <itunes:image href="https://scottmills.github.io/localllama-daily/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Local Llama Daily — Dec 18, 2026: Mistral&#x27;s NemoChonk Nano and Flash drop (day-one Mac speeds and censorship backlash), runtime decensoring vs abliteration, llama.cpp breaks airgapped Vulkan builds, --moe-cache-fit boosts an 8 GB RTX 3070, Relic-Y2K trained on pre-2000 data, quick hits</title>
+    <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Mistral&#x27;s NemoChonk Nano and Flash drop (day-one Mac speeds and censorship backlash), runtime decensoring vs abliteration, llama.cpp breaks airgapped Vulkan builds, --moe-cache-fit boosts an 8 GB RTX 3070, Relic-Y2K trained on pre-2000 data, quick hits.</p><ul><li>Update: What do we think Skydive is, and when could an open source alternative emerge? — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yndlc9/what_do_we_think_skydive_is_and_when_could_an/">https://www.reddit.com/r/LocalLLaMA/comments/1yndlc9/what_do_we_think_skydive_is_and_when_could_an/</a></li><li>Getting a 20B local model to run a full 5e campaign: what worked was taking the rules away from it — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ynkwcq/getting_a_20b_local_model_to_run_a_full_5e/">https://www.reddit.com/r/LocalLLaMA/comments/1ynkwcq/getting_a_20b_local_model_to_run_a_full_5e/</a></li></ul>]]></description>
+    <content:encoded><![CDATA[<p>Daily recap of r/LocalLLaMA: Mistral&#x27;s NemoChonk Nano and Flash drop (day-one Mac speeds and censorship backlash), runtime decensoring vs abliteration, llama.cpp breaks airgapped Vulkan builds, --moe-cache-fit boosts an 8 GB RTX 3070, Relic-Y2K trained on pre-2000 data, quick hits.</p><ul><li>Update: What do we think Skydive is, and when could an open source alternative emerge? — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yndlc9/what_do_we_think_skydive_is_and_when_could_an/">https://www.reddit.com/r/LocalLLaMA/comments/1yndlc9/what_do_we_think_skydive_is_and_when_could_an/</a></li><li>Getting a 20B local model to run a full 5e campaign: what worked was taking the rules away from it — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ynkwcq/getting_a_20b_local_model_to_run_a_full_5e/">https://www.reddit.com/r/LocalLLaMA/comments/1ynkwcq/getting_a_20b_local_model_to_run_a_full_5e/</a></li></ul>]]></content:encoded>
+    <enclosure url="https://scottmills.github.io/localllama-daily/episodes/2026-12-18.mp3" length="2837996" type="audio/mpeg"/>
+    <guid isPermaLink="false">localllama-daily-2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 07:00:00 -0600</pubDate>
+    <itunes:duration>00:05:55</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Local Llama Daily — Dec 17, 2026: DeepSeek V4 Pro served across 7 countries over the internet, Strata vs llama.cpp on the same GGUF (update), llama.cpp v1.2.0, the Qwen 4 35B shadow over 27B and Inkling 2 Mini, repasting RTX 3090s</title>
     <description><![CDATA[<p>Daily recap of r/LocalLLaMA: DeepSeek V4 Pro served across 7 countries over the internet, Strata vs llama.cpp on the same GGUF (update), llama.cpp v1.2.0, the Qwen 4 35B shadow over 27B and Inkling 2 Mini, repasting RTX 3090s.</p><ul><li>Related: Strata devs in action — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ymp1p3/">https://www.reddit.com/r/LocalLLaMA/comments/1ymp1p3/</a></li></ul>]]></description>
