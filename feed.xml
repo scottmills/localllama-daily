@@ -6,7 +6,7 @@
   <atom:link href="https://scottmills.github.io/localllama-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily audio recap of the top posts and discussions on r/LocalLLaMA: new open-weight models, local inference tools, and hardware.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 24 Dec 2026 06:27:59 -0600</lastBuildDate>
+  <lastBuildDate>Fri, 25 Dec 2026 06:17:39 -0600</lastBuildDate>
   <itunes:author>Scott Mills</itunes:author>
   <itunes:owner><itunes:name>Scott Mills</itunes:name></itunes:owner>
   <itunes:image href="https://scottmills.github.io/localllama-daily/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Local Llama Daily — Dec 25, 2026: Frontier AI on 48 GB laptops in 11.2 months, why used enterprise GPUs are dropping while consumer cards stay sky-high, New York&#x27;s Jan 1 training data disclosure law, NemoChonk Nano GSQ-RCO quants and the llama.cpp benchmark bug, Telperion Capabilities Index, and the 0.6B &quot;Merry Christmas&quot; model plus a Hy4.1-Flash uncensoring catch</title>
+    <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Frontier AI on 48 GB laptops in 11.2 months, why used enterprise GPUs are dropping while consumer cards stay sky-high, New York&#x27;s Jan 1 training data disclosure law, NemoChonk Nano GSQ-RCO quants and the llama.cpp benchmark bug, Telperion Capabilities Index, and the 0.6B &quot;Merry Christmas&quot; model plus a Hy4.1-Flash uncensoring catch.</p><ul></ul>]]></description>
+    <content:encoded><![CDATA[<p>Daily recap of r/LocalLLaMA: Frontier AI on 48 GB laptops in 11.2 months, why used enterprise GPUs are dropping while consumer cards stay sky-high, New York&#x27;s Jan 1 training data disclosure law, NemoChonk Nano GSQ-RCO quants and the llama.cpp benchmark bug, Telperion Capabilities Index, and the 0.6B &quot;Merry Christmas&quot; model plus a Hy4.1-Flash uncensoring catch.</p><ul></ul>]]></content:encoded>
+    <enclosure url="https://scottmills.github.io/localllama-daily/episodes/2026-12-25.mp3" length="2916332" type="audio/mpeg"/>
+    <guid isPermaLink="false">localllama-daily-2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 07:00:00 -0600</pubDate>
+    <itunes:duration>00:06:05</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Local Llama Daily — Dec 24, 2026: Tencent Hy4.1-Flash 220B MoE, Jensen Huang says Nvidia will be a frontier AI model company and eyes chip rentals, GLM-5.4 weights finally drop (and get uncensored in minutes), NeonSilicon open-source ASIC design for GPT-OSS 20B, Neutrino-2 26B reasoning model in 4.8 GB, OpenAI EIM1&#x27;s 639K-parameter &quot;Daughter&quot; poetry model</title>
     <description><![CDATA[<p>Daily recap of r/LocalLLaMA: Tencent Hy4.1-Flash 220B MoE, Jensen Huang says Nvidia will be a frontier AI model company and eyes chip rentals, GLM-5.4 weights finally drop (and get uncensored in minutes), NeonSilicon open-source ASIC design for GPT-OSS 20B, Neutrino-2 26B reasoning model in 4.8 GB, OpenAI EIM1&#x27;s 639K-parameter &quot;Daughter&quot; poetry model.</p><ul><li>tencent/Hy4.1-flash · Hugging Face — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ysct4r/tencenthy41flash_hugging_face/">https://www.reddit.com/r/LocalLLaMA/comments/1ysct4r/tencenthy41flash_hugging_face/</a></li><li>Huang: Nvidia Will Now Be a Frontier AI Model Company — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ysi35q/huang_nvidia_will_now_be_a_frontier_ai_model/">https://www.reddit.com/r/LocalLLaMA/comments/1ysi35q/huang_nvidia_will_now_be_a_frontier_ai_model/</a></li><li>zai-org/GLM-5.4 · Hugging Face — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yru5lo/zaiorgglm54_hugging_face/">https://www.reddit.com/r/LocalLLaMA/comments/1yru5lo/zaiorgglm54_hugging_face/</a></li><li>Related: GLM 5.4 Uncensored — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yrwfsm/glm_54_uncensored/">https://www.reddit.com/r/LocalLLaMA/comments/1yrwfsm/glm_54_uncensored/</a></li><li>Open-source ASIC design for GPT-OSS 20B (MXFP4 MoE): ~10k tok/s single-stream and ~80k aggregate tok/s with a batched design — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yru76h/opensource_asic_design_for_gptoss_20b_mxfp4_moe/">https://www.reddit.com/r/LocalLLaMA/comments/1yru76h/opensource_asic_design_for_gptoss_20b_mxfp4_moe/</a></li><li>Neutrino-2: Frontier 26B Reasoning in 4.8 GB — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ysfmfv/neutrino2_frontier_26b_reasoning_in_48_gb/">https://www.reddit.com/r/LocalLLaMA/comments/1ysfmfv/neutrino2_frontier_26b_reasoning_in_48_gb/</a></li><li>Daughter (OpenAI EIM1) 639k parameters, from the Chinese lesbian polycule wedding that just happened in a Chinese MMO at OpenAI — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1ysc880/daughter_openai_eim1_639k_parameters_from_the/">https://www.reddit.com/r/LocalLLaMA/comments/1ysc880/daughter_openai_eim1_639k_parameters_from_the/</a></li></ul>]]></description>
