@@ -6,7 +6,7 @@
   <atom:link href="https://scottmills.github.io/localllama-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily audio recap of the top posts and discussions on r/LocalLLaMA: new open-weight models, local inference tools, and hardware.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 26 Dec 2026 06:32:34 -0600</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 06:32:14 -0600</lastBuildDate>
   <itunes:author>Scott Mills</itunes:author>
   <itunes:owner><itunes:name>Scott Mills</itunes:name></itunes:owner>
   <itunes:image href="https://scottmills.github.io/localllama-daily/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Local Llama Daily — Dec 27, 2026: California&#x27;s Jan 1 AI watermark law and what it could mean for Hugging Face, Qwen Flash Next vs the frontier labs and the RSI debate, Claude Opus 5.6 quietly adding censorship rules (update), Telegram&#x27;s 38 MB Tiny-ASR, Moore Threads&#x27; 64 GB GPU tease, quick hits</title>
+    <description><![CDATA[<p>Daily recap of r/LocalLLaMA: California&#x27;s Jan 1 AI watermark law and what it could mean for Hugging Face, Qwen Flash Next vs the frontier labs and the RSI debate, Claude Opus 5.6 quietly adding censorship rules (update), Telegram&#x27;s 38 MB Tiny-ASR, Moore Threads&#x27; 64 GB GPU tease, quick hits.</p><ul></ul>]]></description>
+    <content:encoded><![CDATA[<p>Daily recap of r/LocalLLaMA: California&#x27;s Jan 1 AI watermark law and what it could mean for Hugging Face, Qwen Flash Next vs the frontier labs and the RSI debate, Claude Opus 5.6 quietly adding censorship rules (update), Telegram&#x27;s 38 MB Tiny-ASR, Moore Threads&#x27; 64 GB GPU tease, quick hits.</p><ul></ul>]]></content:encoded>
+    <enclosure url="https://scottmills.github.io/localllama-daily/episodes/2026-12-27.mp3" length="2848172" type="audio/mpeg"/>
+    <guid isPermaLink="false">localllama-daily-2026-12-27</guid>
+    <pubDate>Sun, 27 Dec 2026 07:00:00 -0600</pubDate>
+    <itunes:duration>00:05:56</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Local Llama Daily — Dec 26, 2026: NVIDIA&#x27;s 1-to-3.5-bit PRQ weight formats in llama.cpp for an unannounced Nemotron model, Minisforum&#x27;s 96 GB single-slot AI 6000 teaser, a community post-mortem on Amazon&#x27;s Ergo, the Unbound creator&#x27;s Reddit ban, a Claude Sonnet 5.6 SecOps safety-filter clash, and a 2-bit local DeepSeek V4.1 Flash Three.js Gear City demo</title>
     <description><![CDATA[<p>Daily recap of r/LocalLLaMA: NVIDIA&#x27;s 1-to-3.5-bit PRQ weight formats in llama.cpp for an unannounced Nemotron model, Minisforum&#x27;s 96 GB single-slot AI 6000 teaser, a community post-mortem on Amazon&#x27;s Ergo, the Unbound creator&#x27;s Reddit ban, a Claude Sonnet 5.6 SecOps safety-filter clash, and a 2-bit local DeepSeek V4.1 Flash Three.js Gear City demo.</p><ul></ul>]]></description>
