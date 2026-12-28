@@ -6,7 +6,7 @@
   <atom:link href="https://scottmills.github.io/localllama-daily/feed.xml" rel="self" type="application/rss+xml"/>
   <description>A short daily audio recap of the top posts and discussions on r/LocalLLaMA: new open-weight models, local inference tools, and hardware.</description>
   <language>en-us</language>
-  <lastBuildDate>Sun, 27 Dec 2026 06:32:14 -0600</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 06:35:29 -0600</lastBuildDate>
   <itunes:author>Scott Mills</itunes:author>
   <itunes:owner><itunes:name>Scott Mills</itunes:name></itunes:owner>
   <itunes:image href="https://scottmills.github.io/localllama-daily/cover.jpg"/>
@@ -14,6 +14,17 @@
   <itunes:category text="Technology"/>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
+  <item>
+    <title>Local Llama Daily — Dec 28, 2026: A 10 GB Muse Glimmer 1.5 quant tops a leaderboard and the sub cries noise, Qwen4-35B at 160 tok/s on a 12 GB RTX 3060, NVIDIA draft PRs name Nemotron 4 Lightning 95B-A7B and Super 422B-A24B (update), Asus&#x27;s cable-only EPYC Venice board, is VRAM still the MoE bottleneck, the agent-harness roundup, quick hits</title>
+    <description><![CDATA[<p>Daily recap of r/LocalLLaMA: A 10 GB Muse Glimmer 1.5 quant tops a leaderboard and the sub cries noise, Qwen4-35B at 160 tok/s on a 12 GB RTX 3060, NVIDIA draft PRs name Nemotron 4 Lightning 95B-A7B and Super 422B-A24B (update), Asus&#x27;s cable-only EPYC Venice board, is VRAM still the MoE bottleneck, the agent-harness roundup, quick hits.</p><ul><li>Related: PSA: KLD and quantization predict model performance extremely poorly — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yv20ct/">https://www.reddit.com/r/LocalLLaMA/comments/1yv20ct/</a></li></ul>]]></description>
+    <content:encoded><![CDATA[<p>Daily recap of r/LocalLLaMA: A 10 GB Muse Glimmer 1.5 quant tops a leaderboard and the sub cries noise, Qwen4-35B at 160 tok/s on a 12 GB RTX 3060, NVIDIA draft PRs name Nemotron 4 Lightning 95B-A7B and Super 422B-A24B (update), Asus&#x27;s cable-only EPYC Venice board, is VRAM still the MoE bottleneck, the agent-harness roundup, quick hits.</p><ul><li>Related: PSA: KLD and quantization predict model performance extremely poorly — <a href="https://www.reddit.com/r/LocalLLaMA/comments/1yv20ct/">https://www.reddit.com/r/LocalLLaMA/comments/1yv20ct/</a></li></ul>]]></content:encoded>
+    <enclosure url="https://scottmills.github.io/localllama-daily/episodes/2026-12-28.mp3" length="2703596" type="audio/mpeg"/>
+    <guid isPermaLink="false">localllama-daily-2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 07:00:00 -0600</pubDate>
+    <itunes:duration>00:05:38</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
   <item>
     <title>Local Llama Daily — Dec 27, 2026: California&#x27;s Jan 1 AI watermark law and what it could mean for Hugging Face, Qwen Flash Next vs the frontier labs and the RSI debate, Claude Opus 5.6 quietly adding censorship rules (update), Telegram&#x27;s 38 MB Tiny-ASR, Moore Threads&#x27; 64 GB GPU tease, quick hits</title>
     <description><![CDATA[<p>Daily recap of r/LocalLLaMA: California&#x27;s Jan 1 AI watermark law and what it could mean for Hugging Face, Qwen Flash Next vs the frontier labs and the RSI debate, Claude Opus 5.6 quietly adding censorship rules (update), Telegram&#x27;s 38 MB Tiny-ASR, Moore Threads&#x27; 64 GB GPU tease, quick hits.</p><ul></ul>]]></description>
